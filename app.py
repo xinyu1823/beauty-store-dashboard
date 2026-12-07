@@ -47,8 +47,6 @@ def load_data():
     finally:
         conn.close()
 
-st.title("💄 美妝保養品銷售管理資料庫儀表板")
-st.caption("Beauty & Skincare Sales Management System ｜ TiDB Cloud × GitHub × Streamlit")
 
 products_df, orders_df, items_df = load_data()
 completed_items = items_df[items_df["status"] == "已完成"].copy()
