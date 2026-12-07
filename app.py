@@ -3,7 +3,9 @@ import pymysql
 import pandas as pd
 import plotly.express as px
 
-st.set_page_config(page_title="美妝保養品銷售管理系統", page_icon="💄", layout="wide")
+st.set_page_config(page_title="LUMIÈRE ATELIER 光采美妝選物", layout="wide")
+st.title("✨ LUMIÈRE ATELIER 光采美妝選物")
+st.caption("Curated Skincare & Makeup Atelier ｜ 精選韓系、日系、法系、美系與台灣美妝保養")
 
 # 連線 TiDB Cloud
 def get_connection():
